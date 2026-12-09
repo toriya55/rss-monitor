@@ -1,0 +1,18 @@
+# ============================================================
+# 更新監視サイト一覧
+# 1行に1サイト。書式：  RSSのURL | 表示名 | 警告日数
+#   ・表示名と警告日数は省略可（省略時：表示名=RSSのタイトル、警告日数=2日）
+#   ・警告日数：最終更新からこの日数を過ぎたら赤く表示
+#   ・行頭に # を付けるとその行は無視（一時停止したいとき）
+#
+# RSSのURLの目安
+#   WordPress … https://ドメイン/feed/
+#   Shopifyブログ … https://ドメイン/blogs/ブログ名.atom
+# ============================================================
+
+https://akamo.jp/feed/ | AKAMO | 2
+https://english.office-share.jp/feed/ | たのしく英会話 | 2
+https://clip-magazine.com/feed/ | クリップ九州 | 2
+https://mexico.ahijo.net/feed/ | アヒージョメキシコ | 2
+https://inatomi.jp/fukuoka/feed/ | 福岡と政治 | 3
+https://office-share.jp/blogs/idea.atom | シェア アイデア集 | 2
